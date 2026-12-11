@@ -53,7 +53,6 @@ My current work includes:
 
 ## News
 
-**September 25,2026** - Giving a talk at STREETS Workshop, George Mason University: Parameter identifiability using PINNs and KANs.
-
-**June 3, 2026** — Presented at the ICM 2026 Satellite Conference, Morgan State University: Data-driven integrated frameworks for modeling protein networks.
+**12 – 16 July 2027:**  I look forward to speaking in a minisymposium organized by Dr. Luke at ICIAM 2027.
+The title of the minisymposium is "Mathematical and computational approaches in health and medicine: from mechanisms to treatment"
 
